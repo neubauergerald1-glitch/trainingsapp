@@ -149,10 +149,11 @@
   function render() {
     const st = S.state;
     document.querySelectorAll(".switch button").forEach(b => b.setAttribute("aria-selected", b.dataset.view === st.view));
-    const isN = st.view === "N";
-    $("training").hidden = isN;
+    const isN = st.view === "N", isS = st.view === "S";
+    $("training").hidden = isN || isS;
     $("nutrition").hidden = !isN;
-    if (isN) renderNutrition(); else renderPlan();
+    $("sport").hidden = !isS;
+    if (isS) window.Sport.show(); else if (isN) renderNutrition(); else renderPlan();
   }
 
   function setView(v) { S.state.view = v; S.save(); render(); }
@@ -227,9 +228,10 @@
   const first = S.load();
   if (first) S.seed(D);
   if (S.state.doneDate && S.state.doneDate !== TODAY) { S.state.done = {}; S.state.doneDate = null; }
-  try { const h = location.hash.slice(1).toLowerCase(); if (h === "a" || h === "b") S.state.view = h.toUpperCase(); if (h === "ernaehrung") S.state.view = "N"; } catch (e) {}
+  try { const h = location.hash.slice(1).toLowerCase(); if (h === "a" || h === "b") S.state.view = h.toUpperCase(); if (h === "ernaehrung") S.state.view = "N"; if (h === "sport") S.state.view = "S"; } catch (e) {}
   const c = renderToday();
   if (!location.hash && c.todayPlan) S.state.view = c.todayPlan;
+  if (!location.hash && new Date().getDay() === 0 && new Date().getHours() >= 18) S.state.view = "S";  // Sonntagabend: Wochenrückblick
   if (!S.state.view) S.state.view = (c.next && c.next.plan) || "A";
   sd.value = S.state.startDate || "";
   S.save();

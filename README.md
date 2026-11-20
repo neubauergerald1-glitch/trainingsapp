@@ -8,6 +8,8 @@ auf den Home-Bildschirm gelegt werden und braucht keinen Server außer einem ein
 - **Plan A / Plan B**: Übungen mit Tipps, Satz-Haken (neuer Tag = automatisch zurückgesetzt)
 - **Gewichtsverlauf**: Eintrag pro Tag, „Letztes Training“, „Rekord“ und Verlaufskurve
 - **Ernährung**: Tagesziele, 8 Rezeptideen pro Woche (wechseln jeden Montag), Rezeptebox, Nahrungsergänzung
+- **Sport-Wochenrückblick** (Strava): MTB-Kilometer und Höhenmeter, Padel, alle anderen Sportarten,
+  Trend zu den Vorwochen mit Warnung bei Nachlassen, 12-Wochen-Verlauf, Statistik mit Vergleichswerten und Jahresvergleich
 - **Datensicherung**: Export/Import als JSON-Datei
 
 Beim ersten Start werden die Gewichte und die Rezeptebox aus der Cowork-Version (Stand 7.11.2026) übernommen.
@@ -25,6 +27,9 @@ Dann http://localhost:8000 öffnen.
 | `js/data.js` | Übungen, Rezeptpool, Startdaten – **hier den Plan anpassen** |
 | `js/store.js` | Speicherung im Browser, Export/Import |
 | `js/app.js` | Logik und Darstellung |
+| `js/sport.js` | Sport-Wochenrückblick |
+| `data/sport.json` | Strava-Aktivitäten (nur Datum, Sportart, km, Höhenmeter, Zeit, kcal) |
+| `tools/build-sport.mjs` | Übernimmt einen Strava-Export in `data/sport.json` |
 | `sw.js` | Offline-Cache (bei Änderungen `VERSION` erhöhen) |
 
 ## Aufs iPhone
@@ -32,3 +37,8 @@ Dann http://localhost:8000 öffnen.
 2. Seite in Safari öffnen → Teilen → „Zum Home-Bildschirm“.
 
 Die Daten liegen nur auf dem jeweiligen Gerät. Regelmäßig über „Daten exportieren“ sichern.
+
+## Strava-Daten aktualisieren
+Jeden Sonntagabend holt eine geplante Claude-Aufgabe die neuen Strava-Aktivitäten, führt
+`node tools/build-sport.mjs <export.json>` aus und lädt `data/sport.json` hoch.
+Gespeichert werden keine Namen, Orte, Routen oder Herzfrequenzen. Padel ist in Strava als „Racquetball“ erfasst.

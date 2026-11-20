@@ -1,6 +1,6 @@
 /* Offline-Cache. Bei Änderungen an der App VERSION erhöhen. */
-const VERSION = "training-v2";
-const FILES = ["./", "index.html", "css/style.css", "js/data.js", "js/store.js", "js/app.js",
+const VERSION = "training-v3";
+const FILES = ["./", "index.html", "css/style.css", "js/data.js", "js/store.js", "js/sport.js", "js/app.js", "data/sport.json",
   "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
