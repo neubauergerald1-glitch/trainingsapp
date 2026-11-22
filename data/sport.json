@@ -1,4 +1,4 @@
-{"updated":"2026-11-20T22:00:55.644Z","source":"Strava","activities":[{"d":"2025-01-19T09:12","t":"EMountainBikeRide","km":30.99,"hm":629,"min":96,"kcal":609},
+{"updated":"2026-11-22T18:48:51.300Z","source":"Strava","activities":[{"d":"2025-01-19T09:12","t":"EMountainBikeRide","km":30.99,"hm":629,"min":96,"kcal":609},
 {"d":"2025-01-26T12:56","t":"EMountainBikeRide","km":37.78,"hm":781,"min":140,"kcal":1259},
 {"d":"2025-02-09T13:02","t":"EMountainBikeRide","km":41.86,"hm":1312,"min":155,"kcal":1439},
 {"d":"2025-02-16T09:25","t":"EMountainBikeRide","km":32.33,"hm":678,"min":108,"kcal":758},
@@ -192,9 +192,16 @@
 {"d":"2026-10-31T09:20","t":"WeightTraining","km":0,"hm":0,"min":54,"kcal":211},
 {"d":"2026-10-31T14:03","t":"EMountainBikeRide","km":31.62,"hm":782,"min":101,"kcal":1151},
 {"d":"2026-11-01T17:42","t":"WeightTraining","km":0,"hm":0,"min":57,"kcal":228},
+{"d":"2026-11-02T19:58","t":"Racquetball","km":0,"hm":0,"min":135,"kcal":672},
 {"d":"2026-11-04T07:13","t":"WeightTraining","km":0,"hm":0,"min":41,"kcal":166},
 {"d":"2026-11-06T15:00","t":"Racquetball","km":0,"hm":0,"min":119,"kcal":661},
 {"d":"2026-11-07T19:25","t":"WeightTraining","km":0,"hm":0,"min":50,"kcal":192},
 {"d":"2026-11-08T09:42","t":"EMountainBikeRide","km":36.65,"hm":1139,"min":126,"kcal":1512},
 {"d":"2026-11-10T07:27","t":"WeightTraining","km":0,"hm":0,"min":49,"kcal":196},
-{"d":"2026-11-15T09:41","t":"EMountainBikeRide","km":31,"hm":644,"min":112,"kcal":994}]}
+{"d":"2026-11-11T07:26","t":"WeightTraining","km":0,"hm":0,"min":48,"kcal":176},
+{"d":"2026-11-13T15:04","t":"Racquetball","km":0,"hm":0,"min":114,"kcal":599},
+{"d":"2026-11-14T17:32","t":"WeightTraining","km":0,"hm":0,"min":53,"kcal":230},
+{"d":"2026-11-15T09:41","t":"EMountainBikeRide","km":31,"hm":644,"min":112,"kcal":994},
+{"d":"2026-11-16T20:00","t":"Racquetball","km":0,"hm":0,"min":131,"kcal":714},
+{"d":"2026-11-21T09:23","t":"WeightTraining","km":0,"hm":0,"min":55,"kcal":261},
+{"d":"2026-11-22T10:06","t":"EMountainBikeRide","km":27.21,"hm":561,"min":94,"kcal":902}]}
