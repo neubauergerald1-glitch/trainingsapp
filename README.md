@@ -7,7 +7,7 @@ auf den Home-Bildschirm gelegt werden und braucht keinen Server außer einem ein
 - **Heute-Karte**: Trainingswoche, Phase (Einstieg / Aufbau / leichte Woche) und welcher Plan heute dran ist
 - **Plan A / Plan B**: Übungen mit Tipps, Satz-Haken (neuer Tag = automatisch zurückgesetzt)
 - **Gewichtsverlauf**: Eintrag pro Tag, „Letztes Training“, „Rekord“ und Verlaufskurve
-- **Ernährung**: Tagesziele, 8 Rezeptideen pro Woche (wechseln jeden Montag), Rezeptebox, Nahrungsergänzung
+- **Ernährung**: Tagesziele, Rezeptideen der Woche aus dem Artefakt (jeden Sonntag neu), Rezeptebox, Nahrungsergänzung
 - **Sport-Wochenrückblick** (Strava): MTB-Kilometer und Höhenmeter, Padel, alle anderen Sportarten,
   Trend zu den Vorwochen mit Warnung bei Nachlassen, 12-Wochen-Verlauf, Statistik mit Vergleichswerten und Jahresvergleich
 - **Datensicherung**: Export/Import als JSON-Datei
@@ -29,6 +29,8 @@ Dann http://localhost:8000 öffnen.
 | `js/app.js` | Logik und Darstellung |
 | `js/sport.js` | Sport-Wochenrückblick |
 | `data/sport.json` | Strava-Aktivitäten (nur Datum, Sportart, km, Höhenmeter, Zeit, kcal) |
+| `data/rezepte.json` | Wochenrezepte aus dem Artefakt „Trainingsplan Gerald“ |
+| `tools/sync-rezepte.mjs` | Übernimmt die Wochenrezepte aus dem Artefakt |
 | `tools/build-sport.mjs` | Übernimmt einen Strava-Export in `data/sport.json` |
 | `sw.js` | Offline-Cache (bei Änderungen `VERSION` erhöhen) |
 

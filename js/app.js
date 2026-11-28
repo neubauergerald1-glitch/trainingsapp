@@ -116,7 +116,20 @@
   }
 
   /* ---------- Rezepte ---------- */
+  /* Wochenrezepte kommen aus dem Artefakt (data/rezepte.json, jeden Sonntag aktualisiert).
+     Ohne Verbindung und ohne gespeicherte Kopie: Vorschläge aus dem eingebauten Rezeptpool. */
+  let REMOTE = null;
+  try { REMOTE = JSON.parse(localStorage.getItem("trainingsapp.rezepte") || "null"); } catch (e) {}
+  fetch("data/rezepte.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(d => {
+    if (d && Array.isArray(d.rezepte) && d.rezepte.length) {
+      REMOTE = d;
+      try { localStorage.setItem("trainingsapp.rezepte", JSON.stringify(d)); } catch (e) {}
+      if (S.state.view === "N") renderNutrition();
+    }
+  }).catch(() => {});
+
   function weekRecipes() {
+    if (REMOTE && REMOTE.rezepte && REMOTE.rezepte.length) return { list: REMOTE.rezepte, stand: REMOTE.stand, remote: true };
     const mon = mondayOf(new Date());
     const idx = Math.round(mon.getTime() / dayMs / 7);
     const out = [];
@@ -124,7 +137,11 @@
       const pool = D.recipes.filter(r => r.when === when);
       for (let k = 0; k < count && k < pool.length; k++) out.push(pool[(idx * count + k) % pool.length]);
     });
-    return { list: out, stand: iso(mon) };
+    return { list: out, stand: fmtD(iso(mon)) };
+  }
+  function findRecipe(id) {
+    const all = [...(REMOTE ? [REMOTE.rezepte, ...(REMOTE.archiv || []).map(w => w.rezepte)].flat() : []), ...D.recipes];
+    return all.find(x => x.id === id);
   }
 
   function card(r, mode) {
@@ -137,7 +154,7 @@
 
   function renderNutrition() {
     const w = weekRecipes();
-    $("wk-stand").textContent = "Woche ab " + fmtD(w.stand);
+    $("wk-stand").textContent = w.remote ? "Stand " + w.stand : "Woche ab " + w.stand;
     $("recipes").innerHTML = w.list.map(r => card(r, "week")).join("");
     const items = Object.values(S.state.box).sort((a, b) => String(b.addedAt).localeCompare(String(a.addedAt)));
     $("box-count").textContent = items.length ? `${items.length} ${items.length === 1 ? "Rezept" : "Rezepte"}` : "";
@@ -190,7 +207,7 @@
     const b = e.target.closest("button[data-add],button[data-rm]"); if (!b) return;
     const id = b.dataset.add || b.dataset.rm, box = S.state.box;
     if (b.dataset.rm || box[id]) delete box[id];
-    else { const r = D.recipes.find(x => x.id === id); if (r) box[id] = Object.assign({}, r, { addedAt: new Date().toISOString() }); }
+    else { const r = findRecipe(id); if (r) box[id] = { id: r.id, name: r.name, when: r.when, protein: r.protein, text: r.text, addedAt: new Date().toISOString() }; }
     S.save(); renderNutrition();
   });
 

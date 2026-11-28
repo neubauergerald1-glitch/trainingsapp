@@ -1,0 +1,64 @@
+{
+ "stand": "22.11.2026",
+ "updated": "2026-11-28T12:13:02.540Z",
+ "quelle": "Artefakt „Trainingsplan Gerald“",
+ "rezepte": [
+  {
+   "id": "eiweiss-palatschinken-kuerbis-topfen",
+   "name": "Eiweiß-Palatschinken mit Kürbis-Topfen-Fülle",
+   "when": "Frühstück",
+   "protein": "36",
+   "text": "1 Ei, 100 g Eiklar, 30 g Haferflocken und etwas Milch mixen und in einer beschichteten Pfanne 2 dünne Palatschinken backen. Mit 150 g Magertopfen, 2 EL Kürbispüree, Zimt und einer Prise Muskat füllen."
+  },
+  {
+   "id": "raeucherforellen-kren-aufstrich",
+   "name": "Räucherforellen-Kren-Aufstrich auf Vollkornbrot",
+   "when": "Frühstück",
+   "protein": "38",
+   "text": "80 g Räucherforelle zerzupfen, mit 150 g Magertopfen, frisch geriebenem Kren, Zitrone und Schnittlauch verrühren. Auf 2 Scheiben Vollkornbrot streichen und mit Vogerlsalat belegen."
+  },
+  {
+   "id": "linsen-hendl-eintopf-wurzelgemuese",
+   "name": "Linsen-Hendl-Eintopf mit Wurzelgemüse",
+   "when": "Mittag",
+   "protein": "44",
+   "text": "150 g Hendlbrust würfeln und anbraten, Zwiebel, Karotte, Sellerie und Petersilwurzel mitrösten, 50 g rote Linsen und 400 ml Suppe dazu und 15 min köcheln. Mit Majoran, Essig und Petersilie abschmecken."
+  },
+  {
+   "id": "puten-laibchen-erdaepfel-vogerlsalat",
+   "name": "Puten-Laibchen mit Erdäpfel-Vogerlsalat",
+   "when": "Mittag",
+   "protein": "40",
+   "text": "150 g Putenfaschiertes mit 1 Ei, Zwiebel, Senf und Majoran mischen, 3 flache Laibchen formen und in wenig Öl je 4 min braten. Dazu 150 g gekochte Erdäpfel mit Vogerlsalat, Kürbiskernöl und Apfelessig."
+  },
+  {
+   "id": "saibling-rote-rueben-kren",
+   "name": "Saiblingsfilet auf Rote-Rüben-Kren-Gemüse",
+   "when": "Abend",
+   "protein": "35",
+   "text": "160 g Saiblingsfilet auf der Hautseite 4 min knusprig braten, kurz wenden. Dazu gekochte Rote Rüben in Würfeln, in wenig Butter mit Kümmel und frisch geriebenem Kren geschwenkt, plus 2 EL Joghurt."
+  },
+  {
+   "id": "hendl-rotkraut-pfanne-apfel-maroni",
+   "name": "Hendl-Rotkraut-Pfanne mit Apfel & Maroni",
+   "when": "Abend",
+   "protein": "41",
+   "text": "170 g Hendlbrust in Streifen anbraten, fein geschnittenes Rotkraut, Apfelspalten und 40 g vorgegarte Maroni dazu und 8 min mit einem Schuss Balsamico und Suppe dünsten. Mit Pfeffer, Zimt und Thymian würzen."
+  },
+  {
+   "id": "bratapfel-vanille-topfen",
+   "name": "Bratapfel mit Vanille-Topfen",
+   "when": "Snack",
+   "protein": "26",
+   "text": "Apfel entkernen, mit Zimt und ein paar Rosinen füllen und 3–4 min in der Mikrowelle (oder 20 min im Rohr) garen. Mit 200 g Magertopfen, glatt gerührt mit Vanille und etwas Milch, servieren."
+  },
+  {
+   "id": "griesskoch-topfen-beerenroester",
+   "name": "Grießkoch mit Topfen & Beerenröster",
+   "when": "Nach dem Training",
+   "protein": "33",
+   "text": "40 g Vollkorngrieß in 300 ml Milch einrühren und 5 min quellen lassen, vom Herd nehmen und 150 g Magertopfen unterrühren. Mit 3 EL rasch erwärmten TK-Beeren und Zimt toppen; liefert Kohlenhydrate und Eiweiß für die Regeneration."
+  }
+ ],
+ "archiv": []
+}
