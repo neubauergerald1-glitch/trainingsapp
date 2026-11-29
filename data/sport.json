@@ -1,4 +1,4 @@
-{"updated":"2026-11-22T18:48:51.300Z","source":"Strava","activities":[{"d":"2025-01-19T09:12","t":"EMountainBikeRide","km":30.99,"hm":629,"min":96,"kcal":609},
+{"updated":"2026-11-29T18:48:14.090Z","source":"Strava","activities":[{"d":"2025-01-19T09:12","t":"EMountainBikeRide","km":30.99,"hm":629,"min":96,"kcal":609},
 {"d":"2025-01-26T12:56","t":"EMountainBikeRide","km":37.78,"hm":781,"min":140,"kcal":1259},
 {"d":"2025-02-09T13:02","t":"EMountainBikeRide","km":41.86,"hm":1312,"min":155,"kcal":1439},
 {"d":"2025-02-16T09:25","t":"EMountainBikeRide","km":32.33,"hm":678,"min":108,"kcal":758},
@@ -204,4 +204,8 @@
 {"d":"2026-11-15T09:41","t":"EMountainBikeRide","km":31,"hm":644,"min":112,"kcal":994},
 {"d":"2026-11-16T20:00","t":"Racquetball","km":0,"hm":0,"min":131,"kcal":714},
 {"d":"2026-11-21T09:23","t":"WeightTraining","km":0,"hm":0,"min":55,"kcal":261},
-{"d":"2026-11-22T10:06","t":"EMountainBikeRide","km":27.21,"hm":561,"min":94,"kcal":902}]}
+{"d":"2026-11-22T10:06","t":"EMountainBikeRide","km":27.21,"hm":561,"min":94,"kcal":902},
+{"d":"2026-11-23T07:33","t":"WeightTraining","km":0,"hm":0,"min":71,"kcal":327},
+{"d":"2026-11-27T15:03","t":"Racquetball","km":0,"hm":0,"min":126,"kcal":794},
+{"d":"2026-11-28T08:55","t":"WeightTraining","km":0,"hm":0,"min":66,"kcal":276},
+{"d":"2026-11-29T07:52","t":"WeightTraining","km":0,"hm":0,"min":59,"kcal":260}]}

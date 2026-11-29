@@ -1,64 +1,126 @@
 {
- "stand": "22.11.2026",
- "updated": "2026-11-28T12:13:02.540Z",
+ "stand": "29.11.2026",
+ "updated": "2026-11-29T18:48:19.008Z",
  "quelle": "Artefakt „Trainingsplan Gerald“",
  "rezepte": [
   {
-   "id": "eiweiss-palatschinken-kuerbis-topfen",
-   "name": "Eiweiß-Palatschinken mit Kürbis-Topfen-Fülle",
+   "id": "birnen-zimt-topfen-oats",
+   "name": "Birnen-Zimt-Topfen-Oats",
    "when": "Frühstück",
-   "protein": "36",
-   "text": "1 Ei, 100 g Eiklar, 30 g Haferflocken und etwas Milch mixen und in einer beschichteten Pfanne 2 dünne Palatschinken backen. Mit 150 g Magertopfen, 2 EL Kürbispüree, Zimt und einer Prise Muskat füllen."
-  },
-  {
-   "id": "raeucherforellen-kren-aufstrich",
-   "name": "Räucherforellen-Kren-Aufstrich auf Vollkornbrot",
-   "when": "Frühstück",
-   "protein": "38",
-   "text": "80 g Räucherforelle zerzupfen, mit 150 g Magertopfen, frisch geriebenem Kren, Zitrone und Schnittlauch verrühren. Auf 2 Scheiben Vollkornbrot streichen und mit Vogerlsalat belegen."
-  },
-  {
-   "id": "linsen-hendl-eintopf-wurzelgemuese",
-   "name": "Linsen-Hendl-Eintopf mit Wurzelgemüse",
-   "when": "Mittag",
-   "protein": "44",
-   "text": "150 g Hendlbrust würfeln und anbraten, Zwiebel, Karotte, Sellerie und Petersilwurzel mitrösten, 50 g rote Linsen und 400 ml Suppe dazu und 15 min köcheln. Mit Majoran, Essig und Petersilie abschmecken."
-  },
-  {
-   "id": "puten-laibchen-erdaepfel-vogerlsalat",
-   "name": "Puten-Laibchen mit Erdäpfel-Vogerlsalat",
-   "when": "Mittag",
-   "protein": "40",
-   "text": "150 g Putenfaschiertes mit 1 Ei, Zwiebel, Senf und Majoran mischen, 3 flache Laibchen formen und in wenig Öl je 4 min braten. Dazu 150 g gekochte Erdäpfel mit Vogerlsalat, Kürbiskernöl und Apfelessig."
-  },
-  {
-   "id": "saibling-rote-rueben-kren",
-   "name": "Saiblingsfilet auf Rote-Rüben-Kren-Gemüse",
-   "when": "Abend",
    "protein": "35",
-   "text": "160 g Saiblingsfilet auf der Hautseite 4 min knusprig braten, kurz wenden. Dazu gekochte Rote Rüben in Würfeln, in wenig Butter mit Kümmel und frisch geriebenem Kren geschwenkt, plus 2 EL Joghurt."
+   "text": "40 g Haferflocken mit 150 g Magertopfen, 100 ml Milch und 15 g Eiweißpulver (Vanille) verrühren und über Nacht ziehen lassen. In der Früh mit einer gewürfelten Birne, Zimt und 10 g gehackten Walnüssen toppen."
   },
   {
-   "id": "hendl-rotkraut-pfanne-apfel-maroni",
-   "name": "Hendl-Rotkraut-Pfanne mit Apfel & Maroni",
+   "id": "eiweiss-kaiserschmarrn-apfel",
+   "name": "Eiweiß-Kaiserschmarrn mit Apfelmus",
+   "when": "Frühstück",
+   "protein": "34",
+   "text": "2 Eier, 100 g Eiklar, 100 g Magertopfen und 30 g Dinkelvollkornmehl glatt rühren, in einer beschichteten Pfanne anbacken, wenden und mit zwei Gabeln zerreißen. Mit Zimt und 3 EL ungesüßtem Apfelmus servieren."
+  },
+  {
+   "id": "paprikahendl-light-reis",
+   "name": "Paprikahendl light mit Reis",
+   "when": "Mittag",
+   "protein": "43",
+   "text": "170 g Hendlbrust würfeln und mit viel Zwiebel anbraten, mit edelsüßem Paprikapulver, 1 EL Paradeisermark und 150 ml Suppe 10 min dünsten. Vom Herd nehmen, 3 EL Joghurt statt Sauerrahm einrühren und mit 60 g (roh) Basmatireis servieren."
+  },
+  {
+   "id": "rindersteak-kohlsprossen-erdaepfelpueree",
+   "name": "Rinderhüftsteak mit Kohlsprossen & Erdäpfelpüree",
+   "when": "Mittag",
+   "protein": "42",
+   "text": "160 g Rinderhüftsteak je 3 min pro Seite braten und rasten lassen. Dazu halbierte Kohlsprossen kurz angeröstet und 150 g Erdäpfel, mit Milch und Muskat zu einem leichten Püree gestampft."
+  },
+  {
+   "id": "zander-sellerie-pueree-petersil",
+   "name": "Zanderfilet auf Sellerie-Püree mit Petersilöl",
    "when": "Abend",
-   "protein": "41",
-   "text": "170 g Hendlbrust in Streifen anbraten, fein geschnittenes Rotkraut, Apfelspalten und 40 g vorgegarte Maroni dazu und 8 min mit einem Schuss Balsamico und Suppe dünsten. Mit Pfeffer, Zimt und Thymian würzen."
+   "protein": "36",
+   "text": "160 g Zanderfilet auf der Hautseite knusprig braten. Dazu 200 g Knollensellerie in Suppe weich kochen, mit einem Schuss Milch pürieren und mit Petersilie, Zitronenzeste und einem Spritzer Rapsöl verfeinern."
   },
   {
-   "id": "bratapfel-vanille-topfen",
-   "name": "Bratapfel mit Vanille-Topfen",
+   "id": "wurzelfleisch-schweinsfilet-kren",
+   "name": "Wurzelfleisch light vom Schweinsfilet mit Kren",
+   "when": "Abend",
+   "protein": "40",
+   "text": "170 g Schweinsfilet in Scheiben schneiden und mit Karotte, gelber Rübe und Petersilwurzel in Streifen 10 min in Suppe mit Kümmel und Lorbeer ziehen lassen. Mit etwas Sud, frisch geriebenem Kren und Schnittlauch anrichten."
+  },
+  {
+   "id": "lebkuchen-topfencreme-orange",
+   "name": "Lebkuchen-Topfencreme mit Orange",
    "when": "Snack",
    "protein": "26",
-   "text": "Apfel entkernen, mit Zimt und ein paar Rosinen füllen und 3–4 min in der Mikrowelle (oder 20 min im Rohr) garen. Mit 200 g Magertopfen, glatt gerührt mit Vanille und etwas Milch, servieren."
+   "text": "200 g Magertopfen mit Lebkuchengewürz, 1 TL Honig, etwas Orangenzeste und einem Schuss Milch cremig rühren. Mit Orangenfilets und ein paar gerösteten Mandelblättchen servieren."
   },
   {
-   "id": "griesskoch-topfen-beerenroester",
-   "name": "Grießkoch mit Topfen & Beerenröster",
+   "id": "ofenerdaepfel-kraeutertopfen-thunfisch",
+   "name": "Ofenerdäpfel mit Kräutertopfen & Thunfisch",
    "when": "Nach dem Training",
-   "protein": "33",
-   "text": "40 g Vollkorngrieß in 300 ml Milch einrühren und 5 min quellen lassen, vom Herd nehmen und 150 g Magertopfen unterrühren. Mit 3 EL rasch erwärmten TK-Beeren und Zimt toppen; liefert Kohlenhydrate und Eiweiß für die Regeneration."
+   "protein": "44",
+   "text": "250 g Erdäpfel halbieren und 8 min in der Mikrowelle (oder 25 min im Rohr) garen. Mit 150 g Magertopfen, verrührt mit Schnittlauch, Petersilie und Knoblauch, sowie 80 g Thunfisch im eigenen Saft füllen."
   }
  ],
- "archiv": []
+ "archiv": [
+  {
+   "stand": "22.11.2026",
+   "rezepte": [
+    {
+     "id": "eiweiss-palatschinken-kuerbis-topfen",
+     "name": "Eiweiß-Palatschinken mit Kürbis-Topfen-Fülle",
+     "when": "Frühstück",
+     "protein": "36",
+     "text": "1 Ei, 100 g Eiklar, 30 g Haferflocken und etwas Milch mixen und in einer beschichteten Pfanne 2 dünne Palatschinken backen. Mit 150 g Magertopfen, 2 EL Kürbispüree, Zimt und einer Prise Muskat füllen."
+    },
+    {
+     "id": "raeucherforellen-kren-aufstrich",
+     "name": "Räucherforellen-Kren-Aufstrich auf Vollkornbrot",
+     "when": "Frühstück",
+     "protein": "38",
+     "text": "80 g Räucherforelle zerzupfen, mit 150 g Magertopfen, frisch geriebenem Kren, Zitrone und Schnittlauch verrühren. Auf 2 Scheiben Vollkornbrot streichen und mit Vogerlsalat belegen."
+    },
+    {
+     "id": "linsen-hendl-eintopf-wurzelgemuese",
+     "name": "Linsen-Hendl-Eintopf mit Wurzelgemüse",
+     "when": "Mittag",
+     "protein": "44",
+     "text": "150 g Hendlbrust würfeln und anbraten, Zwiebel, Karotte, Sellerie und Petersilwurzel mitrösten, 50 g rote Linsen und 400 ml Suppe dazu und 15 min köcheln. Mit Majoran, Essig und Petersilie abschmecken."
+    },
+    {
+     "id": "puten-laibchen-erdaepfel-vogerlsalat",
+     "name": "Puten-Laibchen mit Erdäpfel-Vogerlsalat",
+     "when": "Mittag",
+     "protein": "40",
+     "text": "150 g Putenfaschiertes mit 1 Ei, Zwiebel, Senf und Majoran mischen, 3 flache Laibchen formen und in wenig Öl je 4 min braten. Dazu 150 g gekochte Erdäpfel mit Vogerlsalat, Kürbiskernöl und Apfelessig."
+    },
+    {
+     "id": "saibling-rote-rueben-kren",
+     "name": "Saiblingsfilet auf Rote-Rüben-Kren-Gemüse",
+     "when": "Abend",
+     "protein": "35",
+     "text": "160 g Saiblingsfilet auf der Hautseite 4 min knusprig braten, kurz wenden. Dazu gekochte Rote Rüben in Würfeln, in wenig Butter mit Kümmel und frisch geriebenem Kren geschwenkt, plus 2 EL Joghurt."
+    },
+    {
+     "id": "hendl-rotkraut-pfanne-apfel-maroni",
+     "name": "Hendl-Rotkraut-Pfanne mit Apfel & Maroni",
+     "when": "Abend",
+     "protein": "41",
+     "text": "170 g Hendlbrust in Streifen anbraten, fein geschnittenes Rotkraut, Apfelspalten und 40 g vorgegarte Maroni dazu und 8 min mit einem Schuss Balsamico und Suppe dünsten. Mit Pfeffer, Zimt und Thymian würzen."
+    },
+    {
+     "id": "bratapfel-vanille-topfen",
+     "name": "Bratapfel mit Vanille-Topfen",
+     "when": "Snack",
+     "protein": "26",
+     "text": "Apfel entkernen, mit Zimt und ein paar Rosinen füllen und 3–4 min in der Mikrowelle (oder 20 min im Rohr) garen. Mit 200 g Magertopfen, glatt gerührt mit Vanille und etwas Milch, servieren."
+    },
+    {
+     "id": "griesskoch-topfen-beerenroester",
+     "name": "Grießkoch mit Topfen & Beerenröster",
+     "when": "Nach dem Training",
+     "protein": "33",
+     "text": "40 g Vollkorngrieß in 300 ml Milch einrühren und 5 min quellen lassen, vom Herd nehmen und 150 g Magertopfen unterrühren. Mit 3 EL rasch erwärmten TK-Beeren und Zimt toppen; liefert Kohlenhydrate und Eiweiß für die Regeneration."
+    }
+   ]
+  }
+ ]
 }
